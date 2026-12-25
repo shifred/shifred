@@ -6,7 +6,9 @@
 </p>
 
 <p align="center">
+  <a href="https://ildiz.cc"><img src="https://img.shields.io/badge/ildiz.cc-FF2A6D?style=for-the-badge&logo=hackthebox&logoColor=white" /></a>
   <a href="https://idrok.io"><img src="https://img.shields.io/badge/idrok.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@ildizcc"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
   <a href="https://t.me/idrokio"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/idrokio"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
@@ -16,6 +18,21 @@
 ## 🚀 Loyihalarim
 
 > Quyidagi loyihalarning kodi yopiq (private), lekin ularning o'zi ochiq va ishlab turibdi — kirib ko'rishingiz mumkin.
+
+### 🛡 [ildiz.cc](https://ildiz.cc) — *"Buz. O'rgan. Himoya qil."*
+O'zbek tilidagi kiberxavfsizlik platformasi: hujum ham, himoya ham bitta joyda.
+
+<a href="https://ildiz.cc"><img src="assets/ildiz.jpg" alt="ildiz.cc bosh sahifasi" width="100%" /></a>
+
+- 📚 **3 yo'nalish · 70 bo'lim · 626 dars**: ildiz Asos, Red team va Blue team
+- 🧪 Har bir o'quvchiga alohida **haqiqiy Linux mashina**, brauzerning o'zida ochiladi
+- 🎬 Ovozli animatsiyali video darslar va CTF arenasi
+- 💻 [**ildiz ilovasi**](https://github.com/shifred/ildiz): Kali Linux tayyor turgan terminal, Mac va Windows uchun bepul
+- ▶️ YouTube: [@ildizcc](https://www.youtube.com/@ildizcc)
+
+<a href="https://ildiz.cc"><img src="assets/ildiz-dars.jpg" alt="ildiz.cc darsi: chapda dars, o'ngda lab mashinasi" width="100%" /></a>
+
+`Go` `React` `TypeScript` `Docker` `gVisor` `PostgreSQL`
 
 ### 🧠 [idrok.io](https://idrok.io) — *"Yodlamang — idrok eting."*
 Milliy sertifikat va o'qituvchilar attestatsiyasiga tayyorlov uchun matematika platformasi.
@@ -72,13 +89,13 @@ O'zbek tilidagi bepul **Go (Golang)** o'quv platformasi.
 
 ## 🌱 Boshqa ochiq loyihalar
 
-- [**Ghostty**](https://github.com/ShoxruxGo/Ghostty) — Ghostty + tmux + Neovim terminal muhiti, o'zbek tilida to'liq qo'llanma
-- [**tozayol**](https://github.com/ShoxruxGo/tozayol) — Toshkent havo sifati, transport simulyatsiyasi va ekologik tahlil platformasi
+- [**Ghostty**](https://github.com/shifred/Ghostty) — Ghostty + tmux + Neovim terminal muhiti, o'zbek tilida to'liq qo'llanma
+- [**tozayol**](https://github.com/shifred/tozayol) — Toshkent havo sifati, transport simulyatsiyasi va ekologik tahlil platformasi
 
 ## 📊 Statistika
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=ShoxruxGo&hide_border=true&theme=transparent" />
+  <img height="165" src="https://streak-stats.demolab.com?user=shifred&hide_border=true&theme=transparent" />
 </p>
 
 ---
