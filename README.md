@@ -9,8 +9,8 @@
   <a href="https://ildiz.cc"><img src="https://img.shields.io/badge/ildiz.cc-FF2A6D?style=for-the-badge&logo=hackthebox&logoColor=white" /></a>
   <a href="https://idrok.io"><img src="https://img.shields.io/badge/idrok.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.youtube.com/@ildizcc"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="https://t.me/idrokio"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/idrokio"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://t.me/shifred"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/shifred"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ---
