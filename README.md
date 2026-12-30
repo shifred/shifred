@@ -71,6 +71,18 @@ O'zbek tilidagi bepul **Go (Golang)** o'quv platformasi.
 
 `Go` `Next.js` `TypeScript` `Online Code Runner`
 
+### 🍏 [swiftui.uz](https://swiftui.uz) — *"iOS Dasturchi"*
+**Swift**, **SwiftUI** va iOS dasturlash bo'yicha o'zbek tilidagi bepul darslar. *2025-yil oktabrdan beri.*
+
+<a href="https://swiftui.uz"><img src="assets/swiftui.jpg" alt="swiftui.uz bosh sahifasi" width="100%" /></a>
+
+- 📖 Swift asoslaridan App Store'gacha bosqichma-bosqich darslar
+- 🧩 **410 ta amaliy masala**: oson, o'rta va qiyin darajada
+- 💻 Brauzerning o'zida ishlaydigan **Swift kod muharriri**
+- 📱 Navigatsiya, animatsiya, tarmoq, arxitektura va Firebase mavzulari
+
+`Swift` `SwiftUI` `Next.js` `TypeScript` `Online Code Runner`
+
 ---
 
 ## 🛠 Texnologiyalar
